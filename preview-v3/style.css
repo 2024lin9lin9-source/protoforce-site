@@ -81,7 +81,11 @@ h1, h2, h3 { margin: 0; font-weight: 500; }
 .three h3 { font-size: 24px; letter-spacing: -0.02em; margin-bottom: 12px; }
 .three p { color: var(--muted); }
 
-.rows { list-style: none; margin: -40px 0 0; padding: 0; }
+.inline-photo { margin: 64px 0 0; }
+.inline-photo.top { margin: 0 0 16px; }
+.inline-photo img { display: block; width: 100%; height: auto; border-radius: 4px; }
+
+.rows { list-style: none; margin: 0; padding: 0; }
 .rows li {
   display: grid;
   grid-template-columns: 1fr 1fr;
